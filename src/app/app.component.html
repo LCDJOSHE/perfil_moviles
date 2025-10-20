@@ -1,3 +1,66 @@
-<ion-app>
-  <ion-router-outlet></ion-router-outlet>
-</ion-app>
+<ion-header [translucent]="true" class="ion-no-border">
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title class="ion-text-center">Mi Perfil de Usuario</ion-title>
+    <ion-buttons slot="end">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+
+  <ion-card color="light" class="ion-margin-bottom ion-padding">
+    <div class="ion-text-center">
+      <ion-icon name="person-circle-outline" size="large" color="medium" style="font-size: 80px;"></ion-icon>
+    </div>
+
+    <ion-card-header class="ion-text-center">
+      <ion-card-title color="dark">Jose Gutierrez Estudiante</ion-card-title>
+      <ion-card-subtitle color="primary">Estudiante Ingeniería de Sistemas</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content class="ion-text-center">
+      <p>jmgutierrez@sudamericano.edu.ec</p>
+    </ion-card-content>
+  </ion-card>
+
+  <h2 class="ion-padding-start ion-text-start" style="color: var(--ion-color-primary-shade);">Datos Personales</h2>
+
+  <ion-list lines="full" class="ion-margin-top">
+    <ion-item>
+      <ion-label position="floating" color="medium">Nombre Completo</ion-label>
+      <ion-input type="text" value="Joshua P. Estudiante" clearInput></ion-input>
+      <ion-icon name="person-outline" slot="start" color="primary"></ion-icon>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating" color="medium">Teléfono</ion-label>
+      <ion-input type="tel" value="+593 99 123 4567" clearInput></ion-input>
+      <ion-icon name="call-outline" slot="start" color="primary"></ion-icon>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating" color="medium">Correo Electrónico</ion-label>
+      <ion-input type="email" value="joshe.estudiante@universidad.edu" clearInput></ion-input>
+      <ion-icon name="mail-outline" slot="start" color="primary"></ion-icon>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating" color="medium">Contraseña</ion-label>
+      <ion-input type="password" value="********" clearInput></ion-input>
+      <ion-icon name="lock-closed-outline" slot="start" color="primary"></ion-icon>
+    </ion-item>
+
+  </ion-list>
+
+  <div class="ion-padding-vertical">
+    <ion-button expand="block" color="success" class="ion-margin-top">
+      <ion-icon slot="start" name="save-outline"></ion-icon>
+      Guardar Cambios
+    </ion-button>
+  </div>
+
+</ion-content>

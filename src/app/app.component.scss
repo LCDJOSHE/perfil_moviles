@@ -1,0 +1,36 @@
+ion-card {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 12px; 
+  
+  transition: box-shadow 0.3s ease-in-out;
+  &:hover {
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  }
+}
+
+
+ion-icon[name="person-circle-outline"] {
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+
+ion-list {
+  background: transparent;
+  padding: 0;
+}
+
+ion-item {
+  --padding-start: 0; 
+  
+  --border-color: var(--ion-color-medium);
+  
+  &.item-has-focus {
+    --border-color: var(--ion-color-primary);
+  }
+}
+
+ion-button[color="success"] {
+  --box-shadow: 0 4px 8px rgba(var(--ion-color-success-rgb), 0.4);
+  font-weight: bold;
+}
